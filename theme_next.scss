@@ -26,7 +26,7 @@ body {
   /* Callouts */
   --callout-border-width: 4px;
   --callout-border-opacity: 0.25;
-  --callout-padding: var(--size-4-3) var(--size-4-3) var(--size-4-3) 20px;
+  --callout-padding: var(--size-4-3) var(--size-4-3) var(--size-4-3) var(--size-4-2);
   --callout-radius: var(--radius-s);
   /* Canvas */
   --canvas-dot-pattern: var(--color-base-50);
@@ -35,7 +35,10 @@ body {
   /* Code */
   --code-border-width: 1px;
   --code-border-color: var(--color-base-30);
+  --code-inline-border-width: 1px;
+
   --code-comment: var(--text-muted);
+  --code-radius: var(--radius-s);
   /* Dropdowns */
   --dropdown-background-blend-mode: luminosity;
   /* Dividers between panes */
