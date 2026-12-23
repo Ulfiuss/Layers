@@ -1,13 +1,20 @@
 .graph-controls {
-    border: none;
-    background-color: oklch(1 0 0 /.03);
-    backdrop-filter: blur(20px);
+    background-color: transparent;
+    backdrop-filter: blur(20px) saturate(1.5);
+    &:not(.is-close) {
+        border: none;
+    }
+
     &.is-close {
-        background-color: transparent;
+        background-color: var(--background-primary);
+        mix-blend-mode: luminosity;
+    }
+
+    .collapse-icon svg.svg-icon {
+        mix-blend-mode: luminosity;
     }
 }
 
-.graph-controls {
-    background-color: oklch(1 0 0 /.03);
-    backdrop-filter: blur(20px);
+.graph-control-section {
+    border-bottom: 1px solid var(--background-context-menu-separator);
 }
