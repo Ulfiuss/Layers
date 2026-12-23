@@ -323,7 +323,6 @@ body:not(.is-mobile) .workspace-split.mod-sidedock.mod-left-split .workspace-sid
 /* Suggestion container ----------------------------------------- */
 .suggestion-container {
   background-color: rgba(var(--color-base-25-rgb), 0.9);
-  backdrop-filter: blur(20px);
-  mix-blend-mode: luminosity;
+  backdrop-filter: blur(20px) saturate(10);
   box-shadow: var(--shadow-s);
 }
