@@ -320,6 +320,21 @@ body:not(.is-mobile) .workspace-split.mod-sidedock.mod-left-split .workspace-sid
 .search-result-hover-button {
   color: var(--text-muted)
 }
+
+.search-result-file-matches {
+    /* etc */
+    box-shadow: 
+	    0 0 0 
+	    var(--border-width) 
+	    var(--background-context-menu-separator);
+   .search-result-file-match {
+	    border-bottom: 
+		    var(--border-width) 
+		    solid 
+		    var(--background-secondary);
+	} 
+}
+
 /* Suggestion container ----------------------------------------- */
 .suggestion-container {
   background-color: rgba(var(--color-base-25-rgb), 0.9);
