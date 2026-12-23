@@ -153,9 +153,22 @@ body {
   }
 }
 
+/* Bases ------------------------------------------------------------------------------------------ */
+.bases-toolbar-menu .bases-toolbar-section:not(:last-child) {
+  border-bottom: var(--border-width) solid var(--background-context-menu-separator);
+}
+
+.bases-toolbar-items .suggestion-group[data-group=actions], 
+.bases-toolbar-items .bases-menu-group.mod-actions {
+  border-top: var(--border-width) solid var(--background-context-menu-separator);
+}
+
+.bases-toolbar-menu-container .search-input-container {
+  border-bottom: var(--border-width) solid var(--background-context-menu-separator);
+}
+
 /* Cards ------------------------------------------------------------------------------------------ */
 /* Header separator */
-
 .view-header {
   padding: 0 8px;
 
