@@ -1,9 +1,7 @@
 // Callout stuff
-.callout {
-    border-style: unset;
-    border-inline-start: var(--callout-border-width) solid rgba(var(--callout-color), var(--callout-border-opacity));
-    border-radius: var(--callout-radius);
-    padding: var(--callout-padding);
+.callout-title-inner {
+    font-variant-caps: small-caps;
+    letter-spacing: 0.05em;
 }
 
 /* Embed stuff ------------------------------------------------------------------- */
