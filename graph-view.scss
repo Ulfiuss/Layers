@@ -1,20 +1,21 @@
 .graph-controls {
-    background-color: transparent;
-    backdrop-filter: blur(20px) saturate(1.5);
-    &:not(.is-close) {
-        border: none;
-    }
+  background-color: transparent;
+  backdrop-filter: blur(20px) saturate(1.5);
 
-    &.is-close {
-        background-color: var(--background-primary);
-        mix-blend-mode: luminosity;
-    }
+  &:not(.is-close) {
+    border: none;
+  }
 
-    .collapse-icon svg.svg-icon {
-        mix-blend-mode: luminosity;
-    }
+  &.is-close {
+    background-color: var(--background-primary);
+    mix-blend-mode: luminosity;
+  }
+
+  .collapse-icon svg.svg-icon {
+    mix-blend-mode: luminosity;
+  }
 }
 
 .graph-control-section {
-    border-bottom: 1px solid var(--background-context-menu-separator);
+  border-bottom: 1px solid var(--background-context-menu-separator);
 }

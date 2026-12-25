@@ -1,41 +1,41 @@
 /* Menu stuff -------------------------------------------------------------------- */
 .menu {
-    border: transparent;
-    background-color: var(--background-context-menu);
-    backdrop-filter: var(--menu-backdrop-filter);
+  border: transparent;
+  background-color: var(--background-context-menu);
+  backdrop-filter: var(--menu-backdrop-filter);
 
-    .base-toolbar-sort-item {
-        background: inherit;
-    }
+  .base-toolbar-sort-item {
+    background: inherit;
+  }
 
-    .combobox-button,
-    select.dropdown {
-        background: var(--background-modal-navigation);
-    }
+  .combobox-button,
+  select.dropdown {
+    background: var(--background-modal-navigation);
+  }
 }
 
 .menu-scroll {
-    padding: 5px;
+  padding: 5px;
 }
 
 .menu-separator {
-    border-bottom: 1px solid var(--background-context-menu-separator);
-    margin: 4px -5px;
+  border-bottom: 1px solid var(--background-context-menu-separator);
+  margin: 4px -5px;
 }
 
 .menu-item {
-    padding: 6px 8px;
+  padding: 6px 8px;
 
-    &.selected:not(.is-disabled) {
-        background-color: oklch(1 0 0 / .1);
-        color: var(--text-max-contrast);
+  &.selected:not(.is-disabled) {
+    background-color: oklch(1 0 0 / .1);
+    color: var(--text-max-contrast);
 
-        &:active {
-            border-radius: var(--radius-xl);
-        }
+    &:active {
+      border-radius: var(--radius-xl);
     }
+  }
 
-    &.selected:not(.is-disabled):not(.is-warning) .menu-item-icon {
-        color: var(--text-max-contrast);
-    }
+  &.selected:not(.is-disabled):not(.is-warning) .menu-item-icon {
+    color: var(--text-max-contrast);
+  }
 }

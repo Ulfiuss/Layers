@@ -3,120 +3,120 @@
 /* Titlebar ------------- */
 
 body.is-frameless.is-hidden-frameless.is-popout-modal .titlebar {
-    --titlebar-background: var(--background-primary);
+  --titlebar-background: var(--background-primary);
 }
 
 body {
-    --titlebar-background-focused: var(--titlebar-background);
-    --titlebar-background: var(--background-primary);
+  --titlebar-background-focused: var(--titlebar-background);
+  --titlebar-background: var(--background-primary);
 }
 
 /* Left pane ------------ */
 body:not(.is-phone) .vertical-tab-header-group-items {
-    gap: 0;
-    background-color: var(--background-vertical-tab-group);
-    border-radius: 4px;
-    box-shadow: 0 2px 0 0 var(--background-secondary);
+  gap: 0;
+  background-color: var(--background-vertical-tab-group);
+  border-radius: 4px;
+  box-shadow: 0 2px 0 0 var(--background-secondary);
 }
 
 .vertical-tab-header-group-title {
-    color: var(--text-muted); // make VTHGT more readable
+  color: var(--text-muted); // make VTHGT more readable
 }
 
 body:not(.is-phone) .horizontal-tab-nav-item.is-active,
 body:not(.is-phone) .vertical-tab-nav-item.is-active {
-    color: inherit;
-    background-color: inherit;
-    box-shadow: inset 4px 0 0 0 var(--interactive-accent);
+  color: inherit;
+  background-color: inherit;
+  box-shadow: inset 4px 0 0 0 var(--interactive-accent);
 }
 
 .horizontal-tab-nav-item,
 .vertical-tab-nav-item {
-    border-top: 1px solid var(--background-primary);
-    padding-top: 8px;
-    padding-bottom: 8px;
-    padding-left: 10px;
-    transition: all .2s ease-out;
-    box-shadow: inset 0px 0 0 0 var(--interactive-accent);
-    border-radius: 0;
+  border-top: 1px solid var(--background-primary);
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 10px;
+  transition: all .2s ease-out;
+  box-shadow: inset 0px 0 0 0 var(--interactive-accent);
+  border-radius: 0;
 }
 
 .vertical-tab-nav-item {
-    &:first-of-type {
-        border-radius: 4px 4px 0 0;
-        border-top: none;
-    }
+  &:first-of-type {
+    border-radius: 4px 4px 0 0;
+    border-top: none;
+  }
 
-    &:last-of-type {
-        border-radius: 0 0 4px 4px;
-    }
+  &:last-of-type {
+    border-radius: 0 0 4px 4px;
+  }
 
-    &:hover:active {
-        background-color: transparent;
-        color: var(--text-muted)
-    }
+  &:hover:active {
+    background-color: transparent;
+    color: var(--text-muted)
+  }
 }
 
 /* Right pane ------------ */
 // Scroll mask
 .modal.mod-settings .vertical-tab-content:not(.setting-page) {
-    @include utils.anim-scrollmask;
+  @include utils.anim-scrollmask;
 }
 
 // Setting items
 .setting-group .setting-item:not(.setting-item-heading)::before {
-    display: none; // remove superfluous dividers
+  display: none; // remove superfluous dividers
 }
 
 .setting-group>.setting-items {
-    background-color: transparent;
-    padding: 0;
+  background-color: transparent;
+  padding: 0;
 }
 
 
 .setting-group .setting-group-search:not(:empty)+.setting-items>.setting-item:first-child {
-    border-top-left-radius: var(--setting-items-radius);
-    border-top-right-radius: var(--setting-items-radius);
+  border-top-left-radius: var(--setting-items-radius);
+  border-top-right-radius: var(--setting-items-radius);
 }
 
 
 .vertical-tab-content {
-    &:not(.setting-page) .setting-item:not(.setting-item-heading) {
-        align-items: center;
-        background-color: var(--background-setting-item);
-        border-radius: 4px;
-        margin: 4px 1px 0 1px;
-        padding: 0.75em 24px;
-    }
+  &:not(.setting-page) .setting-item:not(.setting-item-heading) {
+    align-items: center;
+    background-color: var(--background-setting-item);
+    border-radius: 4px;
+    margin: 4px 1px 0 1px;
+    padding: 0.75em 24px;
+  }
 
-    &.setting-page .setting-item:not(.setting-item-heading) {
-        background-color: var(--background-setting-item);
-        border-radius: 4px;
-        margin: 4px 1px 0 1px;
-    }
+  &.setting-page .setting-item:not(.setting-item-heading) {
+    background-color: var(--background-setting-item);
+    border-radius: 4px;
+    margin: 4px 1px 0 1px;
+  }
 }
 
 .horizontal-tab-content,
 .vertical-tab-content {
-    background-color: var(--background-primary);
-    padding-inline-start: 12px;
-    padding-inline-end: 12px;
+  background-color: var(--background-primary);
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
 }
 
 .vertical-tab-header {
-    padding: 12px 6px 12px 12px;
-    background-color: inherit;
+  padding: 12px 6px 12px 12px;
+  background-color: inherit;
 }
 
 // Setting group search
 .setting-group .setting-group-search {
-    border-radius: var(--setting-items-radius);
+  border-radius: var(--setting-items-radius);
 }
 
 // Kludge to make pinned commands look nice
 .setting-group>.setting-items>div>.mobile-option-setting-item {
-    padding: var(--size-4-2) var(--size-4-3);
-    margin: var(--size-4-1) 0 0 0;
-    background-color: var(--background-setting-item);
-    border-radius: 4px;
+  padding: var(--size-4-2) var(--size-4-3);
+  margin: var(--size-4-1) 0 0 0;
+  background-color: var(--background-setting-item);
+  border-radius: 4px;
 }

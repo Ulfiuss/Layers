@@ -1,7 +1,7 @@
 @mixin anim-scrollmask {
-    mask-image: none;
-    animation-name: scrollmask;
-    animation-duration: 1ms;
-    animation-direction: alternate;
-    animation-timeline: scroll(self);
+  mask-image: none;
+  animation-name: scrollmask;
+  animation-duration: 1ms;
+  animation-direction: alternate;
+  animation-timeline: scroll(self);
 }

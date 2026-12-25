@@ -1,41 +1,42 @@
 /* Modals ----------------------- */
 .mod-dim .modal-bg {
-    opacity: 1 !important;
-    background-color: oklch(.2 0 0 / .9);
-    background-image: var(--background-img-modal);
+  opacity: 1 !important;
+  background-color: oklch(.2 0 0 / .9);
+  background-image: var(--background-img-modal);
 }
 
 // Modal button position and size
 .modal-button-container {
-    flex-direction: row-reverse;
-    flex-wrap: nowrap;
-    button {
-        width: 100%;
-    }
+  flex-direction: row-reverse;
+  flex-wrap: nowrap;
+
+  button {
+    width: 100%;
+  }
 }
 
 *:not(.mod-rtl) .modal-button-container {
-    flex-direction: row-reverse;
+  flex-direction: row-reverse;
 }
 
 // Community items browser
 .modal-sidebar {
-    background-color: var(--background-context-menu);
+  background-color: var(--background-context-menu);
 }
 
 .community-modal-search-results-wrapper {
-    border-top: var(--border-width) solid var(--background-context-menu-separator);
-    box-shadow: inset 0 4px 4px -4px oklch(0 0 0 / 30%);
+  border-top: var(--border-width) solid var(--background-context-menu-separator);
+  box-shadow: inset 0 4px 4px -4px oklch(0 0 0 / 30%);
 }
 
 .community-modal-details {
-    border-inline-start: var(--border-width) solid var(--background-context-menu-separator);
+  border-inline-start: var(--border-width) solid var(--background-context-menu-separator);
 }
 
 .modal-setting-nav-bar {
-    border-bottom: var(--border-width) solid var(--background-context-menu-separator);
+  border-bottom: var(--border-width) solid var(--background-context-menu-separator);
 }
 
 .community-modal-info {
-	box-shadow: inset 0 4px 4px -4px oklch(0 0 0 / 30%);
+  box-shadow: inset 0 4px 4px -4px oklch(0 0 0 / 30%);
 }
