@@ -1,4 +1,14 @@
 /* Settings ----------------------------------------------------- */
+/* Titlebar ------------- */
+
+body.is-frameless.is-hidden-frameless.is-popout-modal:not(.is-fullscreen):not(.is-maximized) .titlebar {
+    --titlebar-background: var(--background-primary);
+}
+
+body {
+    --titlebar-background-focused: var(--titlebar-background);
+    --titlebar-background: var(--background-primary);
+}
 /* Left pane ------------ */
 body:not(.is-phone) .vertical-tab-header-group-items {
     gap: 0;
