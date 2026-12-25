@@ -1,8 +1,12 @@
 // Callout stuff
-.callout-title-inner {
+.callout {
+  border-style: none none none solid;
+  .callout-title-inner {
     font-variant-caps: small-caps;
     letter-spacing: 0.05em;
+  }
 }
+
 
 /* Embed stuff ------------------------------------------------------------------- */
 .workspace-leaf-content[data-type=markdown] .markdown-embed, 
