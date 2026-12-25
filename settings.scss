@@ -9,6 +9,7 @@ body {
     --titlebar-background-focused: var(--titlebar-background);
     --titlebar-background: var(--background-primary);
 }
+
 /* Left pane ------------ */
 body:not(.is-phone) .vertical-tab-header-group-items {
     gap: 0;
@@ -56,6 +57,14 @@ body:not(.is-phone) .vertical-tab-nav-item.is-active {
 }
 
 /* Right pane ------------ */
+// Scroll mask
+.modal.mod-settings .vertical-tab-content:not(.setting-page) {
+    mask-image: none;
+    animation-name: scrollmask;
+    animation-duration: 1ms; 
+    animation-direction: alternate;
+    animation-timeline: scroll(self);
+}
 // Setting items
 .setting-group .setting-item:not(.setting-item-heading)::before {
     display: none; // remove superfluous dividers

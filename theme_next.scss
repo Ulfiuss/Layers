@@ -135,6 +135,20 @@ body {
   }
 }
 
+@keyframes scrollmask {
+  0% {
+    mask-image: none;
+  }
+  
+  1% {
+    mask-image: var(--scroll-mask-small);
+  }
+
+  to {
+    mask-image: var(--scroll-mask-small);
+  }
+}
+
 .tree-item-self.is-clickable:hover .tree-item-inner {
         transform: translate(2px);
 }
