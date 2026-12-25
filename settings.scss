@@ -1,3 +1,4 @@
+@use "utils";
 /* Settings ----------------------------------------------------- */
 /* Titlebar ------------- */
 
@@ -22,14 +23,14 @@ body:not(.is-phone) .vertical-tab-header-group-items {
     color: var(--text-muted); // make VTHGT more readable
 }
 
-body:not(.is-phone) .horizontal-tab-nav-item.is-active, 
+body:not(.is-phone) .horizontal-tab-nav-item.is-active,
 body:not(.is-phone) .vertical-tab-nav-item.is-active {
     color: inherit;
     background-color: inherit;
     box-shadow: inset 4px 0 0 0 var(--interactive-accent);
 }
 
-.horizontal-tab-nav-item, 
+.horizontal-tab-nav-item,
 .vertical-tab-nav-item {
     border-top: 1px solid var(--background-primary);
     padding-top: 8px;
@@ -59,25 +60,22 @@ body:not(.is-phone) .vertical-tab-nav-item.is-active {
 /* Right pane ------------ */
 // Scroll mask
 .modal.mod-settings .vertical-tab-content:not(.setting-page) {
-    mask-image: none;
-    animation-name: scrollmask;
-    animation-duration: 1ms; 
-    animation-direction: alternate;
-    animation-timeline: scroll(self);
+    @include utils.anim-scrollmask;
 }
+
 // Setting items
 .setting-group .setting-item:not(.setting-item-heading)::before {
     display: none; // remove superfluous dividers
 }
 
-.setting-group > .setting-items {
+.setting-group>.setting-items {
     background-color: transparent;
     padding: 0;
 }
 
 
-.setting-group .setting-group-search:not(:empty) + .setting-items > .setting-item:first-child {
-    border-top-left-radius: var(--setting-items-radius); 
+.setting-group .setting-group-search:not(:empty)+.setting-items>.setting-item:first-child {
+    border-top-left-radius: var(--setting-items-radius);
     border-top-right-radius: var(--setting-items-radius);
 }
 
@@ -98,7 +96,7 @@ body:not(.is-phone) .vertical-tab-nav-item.is-active {
     }
 }
 
-.horizontal-tab-content, 
+.horizontal-tab-content,
 .vertical-tab-content {
     background-color: var(--background-primary);
     padding-inline-start: 12px;
@@ -116,7 +114,7 @@ body:not(.is-phone) .vertical-tab-nav-item.is-active {
 }
 
 // Kludge to make pinned commands look nice
-.setting-group > .setting-items > div > .mobile-option-setting-item {
+.setting-group>.setting-items>div>.mobile-option-setting-item {
     padding: var(--size-4-2) var(--size-4-3);
     margin: var(--size-4-1) 0 0 0;
     background-color: var(--background-setting-item);
