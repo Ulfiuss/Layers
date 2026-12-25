@@ -1,27 +1,28 @@
 // Callout stuff
 .callout {
-  border-style: none none none solid;
-  .callout-title-inner {
-    font-variant-caps: small-caps;
-    letter-spacing: 0.05em;
-  }
+    border-style: none none none solid;
+
+    .callout-title-inner {
+        font-variant-caps: small-caps;
+        letter-spacing: 0.05em;
+    }
 }
 
 
 /* Embed stuff ------------------------------------------------------------------- */
-.workspace-leaf-content[data-type=markdown] .markdown-embed, 
+.workspace-leaf-content[data-type=markdown] .markdown-embed,
 .workspace-leaf-content[data-type=markdown] .file-embed {
-  border-radius: var(--embed-border-radius);
+    border-radius: var(--embed-border-radius);
 }
 
 /* Image styling ----------------------------------------------- */
 .cm-editor img {
-  border-radius: var(--radius-m);
-  border: 1px solid var(--color-base-30);
-  transition: border .35s var(--anim-expressive-default-spatial);
-  
-  &:hover {
-    // border-radius: var(--radius-m);
-    border: 1px solid var(--color-base-40);
-  }
+    border-radius: var(--radius-m);
+    border: 1px solid var(--color-base-30);
+    transition: border .35s var(--anim-expressive-default-spatial);
+
+    &:hover {
+        // border-radius: var(--radius-m);
+        border: 1px solid var(--color-base-40);
+    }
 }

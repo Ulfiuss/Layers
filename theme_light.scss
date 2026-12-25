@@ -14,7 +14,7 @@
 	--background-modifier-border-focus: hsla(var(--color-accent-hsl), 0.5);
 	--background-modifier-form-field: oklch(97% 0 0);
 	--background-modifier-menu-item-selected: ;
-	--background-setting-item: oklch(98% 0 0); 
+	--background-setting-item: oklch(98% 0 0);
 	--background-vertical-tab-group: white;
 	// borders
 	--card-border-color: oklch(80% 0 0);
@@ -23,11 +23,9 @@
 	--input-shadow-active: inset 0 0 0 1px var(--interactive-hover);
 	--input-shadow-active-accent: inset 0 0 0 1px var(--color-accent-darken);
 	--input-shadow-active-warning: inset 0 0 0 1px var(--background-modifier-error);
-	--color-accent-darken: hsl(
-		calc(var(--accent-h) - 0),
-		calc(var(--accent-s) * 0.9),
-		calc(var(--accent-l) * 0.75)
-	);
+	--color-accent-darken: hsl(calc(var(--accent-h) - 0),
+			calc(var(--accent-s) * 0.9),
+			calc(var(--accent-l) * 0.75));
 	--interactive-normal: var(--background-primary-alt);
 	--interactive-hover: var(--color-base-40);
 	--shadow-s: 0 1px 6px oklch(0 0 0 / 0.2);

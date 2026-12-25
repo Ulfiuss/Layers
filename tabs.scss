@@ -1,7 +1,8 @@
 /* Tab stuff ----------------------------------------------------------------------- */
-.workspace-tab-header.is-active::before, 
+.workspace-tab-header.is-active::before,
 .workspace-tab-header.is-active::after {
-	display: none; /* <-- remove interior corners */
+  display: none;
+  /* <-- remove interior corners */
 }
 
 .workspace-tab-header {
@@ -13,9 +14,9 @@
     padding: 0;
     // tab-active-highlight
     transition: border-top .15s;
-    border-top: 0px solid var(--background-modifier-border-focus); 
+    border-top: 0px solid var(--background-modifier-border-focus);
   }
-  
+
   .workspace-tab-header.is-active {
     box-shadow: 0 1px 0 0 var(--background-secondary);
     background-color: var(--tab-background-active);
@@ -37,9 +38,9 @@
   }
 }
 
-.titlebar .workspace-tab-header-tab-list, 
-.titlebar .workspace-tab-header-new-tab, 
-.mod-root .workspace-tab-header-tab-list, 
+.titlebar .workspace-tab-header-tab-list,
+.titlebar .workspace-tab-header-new-tab,
+.mod-root .workspace-tab-header-tab-list,
 .mod-root .workspace-tab-header-new-tab {
   align-items: stretch;
 }
@@ -53,7 +54,7 @@
   padding: 4px 0 1px;
 }
 
-.workspace-tab-header-tab-list .clickable-icon, 
+.workspace-tab-header-tab-list .clickable-icon,
 .workspace-tab-header-new-tab .clickable-icon {
   padding: var(--size-4-2);
 }
@@ -71,17 +72,19 @@
 /* display tab close button on inactive tabs */
 .workspace .mod-root .workspace-tabs:not(.mod-stacked) .workspace-tab-header:not(.is-active) .workspace-tab-header-inner-close-button {
   display: flex;
-  &:hover { // highlight tab close button on inactive tabs on :hover
+
+  &:hover {
+    // highlight tab close button on inactive tabs on :hover
     background-color: var(--background-modifier-hover);
   }
 }
 
 /* Tabs mod-left-right-split */
-.mod-left-split .workspace-tab-header-container .workspace-tab-header-container-inner, 
+.mod-left-split .workspace-tab-header-container .workspace-tab-header-container-inner,
 .mod-right-split .workspace-tab-header-container .workspace-tab-header-container-inner {
-    padding: 0px 0 6px;
-    margin: 4px 0 0 0;
-    gap: 0;
+  padding: 0px 0 6px;
+  margin: 4px 0 0 0;
+  gap: 0;
 }
 
 .mod-left-split .workspace-tab-header-container .workspace-tab-header,
@@ -89,6 +92,7 @@
   background-color: var(--color-base-35);
   border-radius: 0;
   border-left: 1px solid var(--background-secondary);
+
   /* ## active highlight */
   &.is-active,
   &.is-active {
@@ -108,7 +112,7 @@
   }
 
   &:last-of-type {
-    border-radius: 0 4px 4px 0; 
+    border-radius: 0 4px 4px 0;
   }
 }
 
@@ -116,13 +120,14 @@
 .mod-right-split .workspace-tab-header-inner {
   border-radius: inherit;
   padding: 0 var(--size-4-2);
+
   .is-active {
     padding-top: 1px;
   }
 }
 
 /* Moar padding */
-.workspace-tab-header-status-icon, 
+.workspace-tab-header-status-icon,
 .workspace-tab-header-inner-close-button {
   padding: 4px;
 }

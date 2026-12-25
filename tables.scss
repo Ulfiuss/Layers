@@ -1,35 +1,36 @@
-.markdown-rendered:not(.has-focus){
-  thead tr th {
-  border-left: none !important;
-  border-right: none !important;
-  }
+.markdown-rendered:not(.has-focus) {
+    thead tr th {
+        border-left: none !important;
+        border-right: none !important;
+    }
 
-  tr td,
-  tr th {
-    border-left: none !important;
-    border-right: none !important;
-  }
-} 
+    tr td,
+    tr th {
+        border-left: none !important;
+        border-right: none !important;
+    }
+}
 
 .cm-html-embed td,
 .markdown-rendered td,
 .cm-html-embed th,
 .markdown-rendered th,
 .markdown-source-view.mod-cm6 .cm-table-widget .table-cell-wrapper {
-  padding: 8px 12px;
+    padding: 8px 12px;
 }
 
-.cm-html-embed th, 
+.cm-html-embed th,
 .markdown-rendered th {
-  font-synthesis-small-caps: none;
-  font-variant-caps: small-caps;
-  letter-spacing: 0.05em;
+    font-synthesis-small-caps: none;
+    font-variant-caps: small-caps;
+    letter-spacing: 0.05em;
 }
 
 // make 'add row'-button as bright as drag handle
 .markdown-source-view.mod-cm6 .cm-table-widget {
-  .table-row-btn,
-  .table-col-btn {
-    color: var(--text-muted);
-  }
+
+    .table-row-btn,
+    .table-col-btn {
+        color: var(--text-muted);
+    }
 }

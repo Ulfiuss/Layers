@@ -32,23 +32,24 @@ select,
 .nav-action-button,
 .side-dock-ribbon-action,
 .view-action,
-.sidebar-toggle-button > .clickable-icon,
-.view-header-nav-buttons > .clickable-icon,
-.workspace-drawer-vault-actions > .clickable-icon,
-.view-header-reload-button > .clickable-icon {
+.sidebar-toggle-button>.clickable-icon,
+.view-header-nav-buttons>.clickable-icon,
+.workspace-drawer-vault-actions>.clickable-icon,
+.view-header-reload-button>.clickable-icon {
   padding: 8px 10px;
 }
 
 .clickable-icon.extra-setting-button {
-    padding: 6px;
+  padding: 6px;
 }
 
-.pdf-toolbar-left > .clickable-icon {
+.pdf-toolbar-left>.clickable-icon {
   padding: 6px 8px;
 }
 
 // Hover stuff
-*:not(.search-row) > .clickable-icon {
+*:not(.search-row)>.clickable-icon {
+
   &.has-active-menu,
   &:hover:active {
     background-color: transparent;
@@ -75,18 +76,19 @@ select,
   &.mod-left {
     padding: 4px 0 5px 1px;
   }
-  
+
   &.mod-right {
     padding: 4px 0 1px 0;
+
     .clickable-icon {
-     padding: 8px;
+      padding: 8px;
     }
   }
 }
 
 /* special rules for buttons on light backgrounds e. g. setting-items */
 .vertical-tab-content button:not(.clickable-icon):not(.mod-cta) {
-  &:not(.mod-warning) { 
+  &:not(.mod-warning) {
     background-color: var(--background-modal-navigation);
   }
 
@@ -104,13 +106,15 @@ select,
 }
 
 /* the same for dropdowns */
-.vertical-tab-content select, 
+.vertical-tab-content select,
 .setting-item .dropdown,
 .setting-item .combobox-button {
   background-color: var(--background-modal-navigation);
+
   &:hover {
     background-color: var(--color-base-40);
   }
+
   &:active {
     background-color: transparent;
   }
@@ -124,7 +128,7 @@ select,
     .clickable-icon {
       position: relative;
 
-    } 
+    }
 
     .clickable-icon:hover {
       background-color: transparent;
@@ -142,7 +146,7 @@ select,
       color: var(--text-faint);
       transition: color .15s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    
+
     &:hover .clickable-icon::after {
       position: absolute;
       content: "";
@@ -159,14 +163,14 @@ select,
     &:hover:active .clickable-icon::after {
       background-color: transparent;
     }
-  } 
+  }
 }
 
 .clickable-icon,
 .side-dock-ribbon-action,
 body:not(.is-mobile) .workspace-split.mod-primary-split .workspace-sidedock-vault-profile .workspace-drawer-vault-switcher {
   transition: background-color 150ms cubic-bezier(0.61, 1, 0.87, 1);
-  
+
   &:hover {
     transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1);
   }
@@ -175,11 +179,12 @@ body:not(.is-mobile) .workspace-split.mod-primary-split .workspace-sidedock-vaul
 .side-dock-ribbon-action {
   position: relative;
   padding: 8px 10px 8px 14px;
-  
-  &:hover, &:active {
+
+  &:hover,
+  &:active {
     background-color: transparent;
   }
-  
+
   &::after {
     content: "";
     position: absolute;
@@ -192,7 +197,7 @@ body:not(.is-mobile) .workspace-split.mod-primary-split .workspace-sidedock-vaul
     transition: inherit;
     background-color: transparent;
     border-radius: inherit;
-  
+
   }
 
   &:hover:not(:active)::after {
@@ -208,34 +213,34 @@ body:not(.is-mobile) .workspace-split.mod-primary-split .workspace-sidedock-vaul
 // Titlebar buttons ------------------------------------------- /
 .titlebar-button {
   position: relative;
-  
+
   &:hover {
     background-color: transparent;
   }
 }
 
-.mod-linux .titlebar-button.mod-close:hover, 
+.mod-linux .titlebar-button.mod-close:hover,
 .mod-windows .titlebar-button.mod-close:hover {
-    background-color: transparent;
+  background-color: transparent;
 }
 
 .titlebar-button.mod-minimize:hover::after,
 .titlebar-button.mod-maximize:hover::after,
 .titlebar-button.mod-close:hover::after {
-    content: "";
-    height: 28px;
-    width: 28px;
-    background-color: rgba(255 255 255 / .1);
-    top: auto;
-    left: 8px;
-    right: auto;
-    bottom: auto;
-    position: absolute;
-    border-radius: 28px;
+  content: "";
+  height: 28px;
+  width: 28px;
+  background-color: rgba(255 255 255 / .1);
+  top: auto;
+  left: 8px;
+  right: auto;
+  bottom: auto;
+  position: absolute;
+  border-radius: 28px;
 }
 
 .is-hidden-frameless:not(.is-fullscreen).is-focused .titlebar-button-container.mod-right {
-    background-color: transparent;
+  background-color: transparent;
 }
 
 // Sliders ---------------------------------------------------- /
@@ -248,14 +253,14 @@ input[type='range']::-webkit-slider-thumb {
 .checkbox-container {
   background-color: var(--background-setting-item);
   box-shadow: inset 0 0 0 1px var(--background-modifier-border-hover);
-  transition: 
+  transition:
     box-shadow 0.15s,
     outline 0.15s ease-in-out,
     border 0.15s ease-in-out,
-    opacity 0.15s ease-in-out, 
+    opacity 0.15s ease-in-out,
     background-image 0.15s;
 
-  &:hover  {
+  &:hover {
     box-shadow: inset 0 0 0 1px var(--color-base-50);
   }
 
@@ -295,6 +300,7 @@ input[type='range']::-webkit-slider-thumb {
   //  height: var(--toggle-thumb-height);
   //}
 }
+
 // Modal switches
 .modal .checkbox-container.is-enabled::after {
   background-image: var(--check-mark);
@@ -304,6 +310,6 @@ input[type='range']::-webkit-slider-thumb {
 .checkbox-container.mod-small,
 .setting-group.mod-list .checkbox-container {
   &.is-enabled::after {
-    background-image: var(--check-mark-small) 
+    background-image: var(--check-mark-small)
   }
 }
